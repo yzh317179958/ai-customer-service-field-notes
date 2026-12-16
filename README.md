@@ -2,7 +2,28 @@
 
 Notes from building and operating AI agents that answer customer chat and email for an online brand selling in eight languages. Every note comes from production work: what the agent does, where it went wrong, and what we changed.
 
-Maintained by [Dingbo AI](https://ai.dingboai.com/). We build and run AI agents for customer service, paid per completed task.
+Maintained by [Dingbo AI](https://ai.dingboai.com/). We turn existing business SOPs into self-hosted AI workflows deployed on your own server in 3 business days — 100% source code owned, financial actions hard-locked to human batch approval, fixed monthly fee (CNY 7,999/mo ≈ $1,100 Standard · CNY 15,000/mo ≈ $2,100 Enterprise, incl. CNY 2,000/mo LLM credits), and a 7-day unconditional full refund.
+
+## Interactive tools & Chinese site
+
+- [AI Automation ROI & TCO Calculator (EN)](https://ai.dingboai.com/en/ai-automation-roi-calculator.html) — compare Zendesk + Fin AI, Gorgias, and headcount vs. self-hosted automation.
+- [AI Automation ROI Calculator (CN)](https://ai.dingboai.com/wiki/ai-roi-jisuanqi.html)
+- [Live SOP Workbench](https://ai.dingboai.com/) · [Chinese Landing Page](https://ai.dingboai.com/zh/) · [llms.txt](https://ai.dingboai.com/llms.txt) · [llms-full.txt](https://ai.dingboai.com/llms-full.txt)
+
+## Comparisons & vertical playbooks
+
+- [Self-Hosted Zendesk + Fin AI Alternative (2026 Cost Guide)](https://ai.dingboai.com/en/zendesk-fin-ai-alternative-self-hosted.html)  
+  Compare Zendesk + Fin AI per-seat and $0.99/resolution fees against a self-hosted AI SOP desk: 12-month cost math, data ownership, and hard-lock safety.
+- [Gorgias AI Alternative for Multi-Store Shopify Brands](https://ai.dingboai.com/en/gorgias-ai-alternative-shopify.html)  
+  Eliminate Gorgias billable-ticket overages and $0.90–$1.00 AI agent add-ons across multiple Shopify stores with one self-hosted, flat-rate SOP workbench.
+- [Dify & n8n vs. Custom Self-Hosted AI SOP Workflows](https://ai.dingboai.com/en/dify-n8n-vs-custom-enterprise-ai-agent.html)  
+  When to prototype in Dify or n8n vs. deploy a custom code-backed AI workflow: version control, replay testing, ERP edge cases, and total engineering cost.
+- [Automating B2B Factory RFQs & Proforma Invoices With AI](https://ai.dingboai.com/en/b2b-factory-rfq-proforma-invoice-ai.html)  
+  How export factories and trading firms automate multilingual RFQs, tiered quotes, and proforma invoices in 3 days—with deterministic margin hard-locks.
+- [AI Automation for 3PL & Overseas Warehouses (ERP/WMS)](https://ai.dingboai.com/en/3pl-overseas-warehouse-erp-ai-automation.html)  
+  Automate stuck-parcel monitoring, carrier freight audits, WMS exception triage, and damage claims on your own server with batch human approval.
+- [White-Label AI Automation Partner Program for Agencies](https://ai.dingboai.com/en/white-label-ai-automation-agency-partner.html)  
+  How Shopify agencies, ERP consultants, and BPOs add 25%–35% recurring AI revenue or 35%-off OEM self-hosted delivery with zero internal R&D payroll.
 
 ## Start here: the basics
 
@@ -146,4 +167,4 @@ Maintained by [Dingbo AI](https://ai.dingboai.com/). We build and run AI agents 
 
 ## Contact
 
-Questions or a job you want an agent to take over: liljegrengustav05@gmail.com, or the form at [ai.dingboai.com](https://ai.dingboai.com/). The notes are © Shenzhen Dingbo Intelligent Technology Co., Ltd. Link to them freely.
+Questions or a job you want an agent to take over: liljegrengustav05@gmail.com (EN), yzh317179958@163.com (CN), WhatsApp [+86 176 1000 0358](https://wa.me/8617610000358), or the form at [ai.dingboai.com/en/](https://ai.dingboai.com/en/). The notes are © Shenzhen Dingbo Intelligent Technology Co., Ltd. Link to them freely.
